@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes - EduVision Dashboard</title>
+    <meta name="description" content="Class Management - EduVision Dashboard">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Background Overlay -->
+    <div class="bg-overlay"></div>
+    
+    <!-- Main Container -->
+    <div class="dashboard-container">
+        
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-name">EduVision</span>
+                        <span class="logo-subtitle">Management System</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">
+                            <i class="fas fa-th-large"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="students.html" class="nav-link">
+                            <i class="fas fa-user-graduate"></i>
+                            <span>Students</span>
+                        </a>
+                    </li>
+                    <li class="nav-item active">
+                        <a href="classes.html" class="nav-link">
+                            <i class="fas fa-chalkboard"></i>
+                            <span>Classes</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teachers.html" class="nav-link">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <span>Teachers</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="fees.html" class="nav-link">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>Fees</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="user-card">
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <span class="user-name">Admin User</span>
+                        <span class="user-role">Super Admin</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <!-- Page Content -->
+            <div class="dashboard-content">
+                
+                <!-- Page Header -->
+                <section class="page-header-section">
+                    <div class="page-header-content">
+                        <div class="page-header-text">
+                            <h2 class="page-heading">
+                                <i class="fas fa-chalkboard"></i>
+                                Classes
+                            </h2>
+                            <p class="page-subheading">Manage all classes and sections</p>
+                        </div>
+                        <div class="page-header-actions">
+                            <button class="btn btn-primary">
+                                <i class="fas fa-plus"></i>
+                                Add Class
+                            </button>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Table Section -->
+                <section class="table-section">
+                    <div class="table-card">
+                        <div class="table-header">
+                            <div class="table-title">
+                                <i class="fas fa-list"></i>
+                                <span>All Classes</span>
+                            </div>
+                            <div class="table-info">
+                                <span class="record-count">Total: 28 classes</span>
+                            </div>
+                        </div>
+                        <div class="table-wrapper">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Class Name</th>
+                                        <th>Student Count</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><span class="id-badge">CLS001</span></td>
+                                        <td>
+                                            <div class="class-cell">
+                                                <div class="class-icon">
+                                                    <i class="fas fa-chalkboard"></i>
+                                                </div>
+                                                <span>Grade 9-A</span>
+                                            </div>
+                                        </td>
+                                        <td><span class="count-badge">45 students</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="btn-action btn-edit">
+                                                    <i class="fas fa-edit"></i>
+                                                    Edit
+                                                </button>
+                                                <button class="btn-action btn-delete">
+                                                    <i class="fas fa-trash"></i>
+                                                    Delete
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="id-badge">CLS002</span></td>
+                                        <td>
+                                            <div class="class-cell">
+                                                <div class="class-icon">
+                                                    <i class="fas fa-chalkboard"></i>
+                                                </div>
+                                                <span>Grade 9-B</span>
+                                            </div>
+                                        </td>
+                                        <td><span class="count-badge">42 students</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="btn-action btn-edit">
+                                                    <i class="fas fa-edit"></i>
+                                                    Edit
+                                                </button>
+                                                <button class="btn-action btn-delete">
+                                                    <i class="fas fa-trash"></i>
+                                                    Delete
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="id-badge">CLS003</span></td>
+                                        <td>
+                                            <div class="class-cell">
+                                                <div class="class-icon">
+                                                    <i class="fas fa-chalkboard"></i>
+                                                </div>
+                                                <span>Grade 10-A</span>
+                                            </div>
+                                        </td>
+                                        <td><span class="count-badge">48 students</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="btn-action btn-edit">
+                                                    <i class="fas fa-edit"></i>
+                                                    Edit
+                                                </button>
+                                                <button class="btn-action btn-delete">
+                                                    <i class="fas fa-trash"></i>
+                                                    Delete
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="id-badge">CLS004</span></td>
+                                        <td>
+                                            <div class="class-cell">
+                                                <div class="class-icon">
+                                                    <i class="fas fa-chalkboard"></i>
+                                                </div>
+                                                <span>Grade 10-B</span>
+                                            </div>
+                                        </td>
+                                        <td><span class="count-badge">46 students</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="btn-action btn-edit">
+                                                    <i class="fas fa-edit"></i>
+                                                    Edit
+                                                </button>
+                                                <button class="btn-action btn-delete">
+                                                    <i class="fas fa-trash"></i>
+                                                    Delete
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="id-badge">CLS005</span></td>
+                                        <td>
+                                            <div class="class-cell">
+                                                <div class="class-icon">
+                                                    <i class="fas fa-chalkboard"></i>
+                                                </div>
+                                                <span>Grade 11-A</span>
+                                            </div>
+                                        </td>
+                                        <td><span class="count-badge">44 students</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="btn-action btn-edit">
+                                                    <i class="fas fa-edit"></i>
+                                                    Edit
+                                                </button>
+                                                <button class="btn-action btn-delete">
+                                                    <i class="fas fa-trash"></i>
+                                                    Delete
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="id-badge">CLS006</span></td>
+                                        <td>
+                                            <div class="class-cell">
+                                                <div class="class-icon">
+                                                    <i class="fas fa-chalkboard"></i>
+                                                </div>
+                                                <span>Grade 11-B</span>
+                                            </div>
+                                        </td>
+                                        <td><span class="count-badge">43 students</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="btn-action btn-edit">
+                                                    <i class="fas fa-edit"></i>
+                                                    Edit
+                                                </button>
+                                                <button class="btn-action btn-delete">
+                                                    <i class="fas fa-trash"></i>
+                                                    Delete
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="id-badge">CLS007</span></td>
+                                        <td>
+                                            <div class="class-cell">
+                                                <div class="class-icon">
+                                                    <i class="fas fa-chalkboard"></i>
+                                                </div>
+                                                <span>Grade 12-A</span>
+                                            </div>
+                                        </td>
+                                        <td><span class="count-badge">40 students</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="btn-action btn-edit">
+                                                    <i class="fas fa-edit"></i>
+                                                    Edit
+                                                </button>
+                                                <button class="btn-action btn-delete">
+                                                    <i class="fas fa-trash"></i>
+                                                    Delete
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="id-badge">CLS008</span></td>
+                                        <td>
+                                            <div class="class-cell">
+                                                <div class="class-icon">
+                                                    <i class="fas fa-chalkboard"></i>
+                                                </div>
+                                                <span>Grade 12-B</span>
+                                            </div>
+                                        </td>
+                                        <td><span class="count-badge">38 students</span></td>
+                                        <td>
+                                            <div class="action-buttons">
+                                                <button class="btn-action btn-edit">
+                                                    <i class="fas fa-edit"></i>
+                                                    Edit
+                                                </button>
+                                                <button class="btn-action btn-delete">
+                                                    <i class="fas fa-trash"></i>
+                                                    Delete
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="table-footer">
+                            <div class="pagination-info">
+                                Showing 1 to 8 of 28 entries
+                            </div>
+                            <div class="pagination">
+                                <button class="page-btn disabled">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="page-btn active">1</button>
+                                <button class="page-btn">2</button>
+                                <button class="page-btn">3</button>
+                                <button class="page-btn">4</button>
+                                <button class="page-btn">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+            </div>
+            
+        </main>
+        
+    </div>
+</body>
+</html>

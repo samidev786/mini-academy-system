@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduVision - Student Management Dashboard</title>
+    <meta name="description" content="Premium Student Management System Dashboard">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Background Overlay -->
+    <div class="bg-overlay"></div>
+    
+    <!-- Main Container -->
+    <div class="dashboard-container">
+        
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-name">EduVision</span>
+                        <span class="logo-subtitle">Management System</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="nav-item active">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-th-large"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./students.html" class="nav-link">
+                            <i class="fas fa-user-graduate"></i>
+                            <span>Students</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./classes.html" class="nav-link">
+                            <i class="fas fa-chalkboard"></i>
+                            <span>Classes</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./teachers.html" class="nav-link">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <span>Teachers</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./fees.html" class="nav-link">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>Fees</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="user-card">
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <span class="user-name">Admin User</span>
+                        <span class="user-role">Super Admin</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                
+                <!-- Welcome Section -->
+                <section class="welcome-section">
+                    <div class="welcome-card">
+                        <div class="welcome-text">
+                            <h2>Welcome back, Admin!</h2>
+                            <p>Here's what's happening with your institution today.</p>
+                        </div>
+                        <div class="welcome-illustration">
+                            <div class="illustration-circle">
+                                <i class="fas fa-school"></i>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Statistics Cards Grid -->
+                <section class="stats-grid">
+                    
+                    <!-- Total Students Card -->
+                    <article class="stat-card students">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="card-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="card-info">
+                                <span class="card-label">Total Students</span>
+                                <h2 class="card-value">1,250</h2>
+                                <span class="card-subtitle">
+                                    <i class="fas fa-arrow-up"></i>
+                                    +12% from last month
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-decoration">
+                            <svg viewBox="0 0 200 100" preserveAspectRatio="none">
+                                <path d="M0,50 Q50,20 100,50 T200,50 L200,100 L0,100 Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </article>
+                    
+                    <!-- Total Classes Card -->
+                    <article class="stat-card classes">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="card-icon">
+                                <i class="fas fa-chalkboard"></i>
+                            </div>
+                            <div class="card-info">
+                                <span class="card-label">Total Classes</span>
+                                <h2 class="card-value">28</h2>
+                                <span class="card-subtitle">
+                                    <i class="fas fa-layer-group"></i>
+                                    Across all grades
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-decoration">
+                            <svg viewBox="0 0 200 100" preserveAspectRatio="none">
+                                <path d="M0,50 Q50,20 100,50 T200,50 L200,100 L0,100 Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </article>
+                    
+                    <!-- Total Teachers Card -->
+                    <article class="stat-card teachers">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="card-icon">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                            <div class="card-info">
+                                <span class="card-label">Total Teachers</span>
+                                <h2 class="card-value">45</h2>
+                                <span class="card-subtitle">
+                                    <i class="fas fa-user-plus"></i>
+                                    +3 new this semester
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-decoration">
+                            <svg viewBox="0 0 200 100" preserveAspectRatio="none">
+                                <path d="M0,50 Q50,20 100,50 T200,50 L200,100 L0,100 Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </article>
+                    
+                    <!-- Paid Students Card -->
+                    <article class="stat-card paid">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="card-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="card-info">
+                                <span class="card-label">Paid Students</span>
+                                <h2 class="card-value">980</h2>
+                                <span class="card-subtitle success">
+                                    <i class="fas fa-percentage"></i>
+                                    78.4% payment rate
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-decoration">
+                            <svg viewBox="0 0 200 100" preserveAspectRatio="none">
+                                <path d="M0,50 Q50,20 100,50 T200,50 L200,100 L0,100 Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </article>
+                    
+                    <!-- Unpaid Students Card -->
+                    <article class="stat-card unpaid">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="card-icon">
+                                <i class="fas fa-exclamation-circle"></i>
+                            </div>
+                            <div class="card-info">
+                                <span class="card-label">Unpaid Students</span>
+                                <h2 class="card-value">270</h2>
+                                <span class="card-subtitle warning">
+                                    <i class="fas fa-clock"></i>
+                                    Pending payments
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-decoration">
+                            <svg viewBox="0 0 200 100" preserveAspectRatio="none">
+                                <path d="M0,50 Q50,20 100,50 T200,50 L200,100 L0,100 Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </article>
+                    
+                    <!-- Total Revenue Card -->
+                    <article class="stat-card revenue">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="card-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div class="card-info">
+                                <span class="card-label">Total Revenue</span>
+                                <h2 class="card-value">$125,400</h2>
+                                <span class="card-subtitle success">
+                                    <i class="fas fa-trending-up"></i>
+                                    +18% growth
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-decoration">
+                            <svg viewBox="0 0 200 100" preserveAspectRatio="none">
+                                <path d="M0,50 Q50,20 100,50 T200,50 L200,100 L0,100 Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </article>
+                    
+                </section>
+                
+            </div>
+            
+            <!-- Footer -->
+            <footer class="dashboard-footer">
+                <div class="footer-content">
+                    <p class="copyright">
+                        © 2026 EduVision Student Management System. All Rights Reserved.
+                    </p>
+                    <p class="footer-links">
+                        <span>Privacy Policy</span>
+                        <span class="divider">|</span>
+                        <span>Terms of Service</span>
+                        <span class="divider">|</span>
+                        <span>Support</span>
+                    </p>
+                </div>
+            </footer>
+            
+        </main>
+        
+    </div>
+    
+</body>
+</html>
